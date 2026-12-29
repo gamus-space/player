@@ -10,12 +10,12 @@ jobs:
 
     strategy:
       matrix:
-        node-version: [18.x]
+        node-version: ['26.x']
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v7
     - name: Use Node.js ${{ matrix.node-version }}
-      uses: actions/setup-node@v2
+      uses: actions/setup-node@v7
       with:
         node-version: ${{ matrix.node-version }}
 
@@ -24,7 +24,7 @@ jobs:
     - run: cp 404.html dist/
 
     - name: Deploy
-      uses: JamesIves/github-pages-deploy-action@4.1.5
+      uses: JamesIves/github-pages-deploy-action@v4
       with:
         branch: gh-pages
         folder: dist
