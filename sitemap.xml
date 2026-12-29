@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gamus.space/</loc>
-    <lastmod>2026-07-31</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -547,6 +547,10 @@
     <changefreq>yearly</changefreq>
   </url>
   <url>
+    <loc>https://gamus.space/PC/Discworld/</loc>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
     <loc>https://gamus.space/Amiga/Dogs_of_War/</loc>
     <changefreq>yearly</changefreq>
   </url>
@@ -604,6 +608,10 @@
   </url>
   <url>
     <loc>https://gamus.space/Amiga/Dune_II/</loc>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://gamus.space/PC/Dungeon_Master_II/</loc>
     <changefreq>yearly</changefreq>
   </url>
   <url>
@@ -692,6 +700,10 @@
   </url>
   <url>
     <loc>https://gamus.space/Amiga/F%2FA-18_Interceptor/</loc>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://gamus.space/PC/Fade_to_Black/</loc>
     <changefreq>yearly</changefreq>
   </url>
   <url>
@@ -1479,6 +1491,10 @@
     <changefreq>yearly</changefreq>
   </url>
   <url>
+    <loc>https://gamus.space/PC/Prisoner_of_Ice/</loc>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
     <loc>https://gamus.space/Amiga/Project-X/</loc>
     <changefreq>yearly</changefreq>
   </url>
@@ -2047,6 +2063,10 @@
     <changefreq>yearly</changefreq>
   </url>
   <url>
+    <loc>https://gamus.space/PC/WWF_WrestleMania/</loc>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
     <loc>https://gamus.space/PC/Wacky_Wheels/</loc>
     <changefreq>yearly</changefreq>
   </url>
@@ -2148,6 +2168,10 @@
   </url>
   <url>
     <loc>https://gamus.space/Amiga/Yo!_Joe!/</loc>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://gamus.space/PC/Z/</loc>
     <changefreq>yearly</changefreq>
   </url>
   <url>
