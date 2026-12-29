@@ -66,6 +66,7 @@ export const invalidSongs = [
 	"VGMPF/PC/Blackthorne/02.xmi",
 	"VGMPF/PC/Dune II/DUNE1.ADL#3",
 	"VGMPF/PC/Raptor Call of the Shadows/15 - Boss 1.mus#140",
+	"resources/OPL3/Fade to Black/SILENCE.XMI",
 	"resources/OPL3/Polanie/muzyka09.s3m",
 	"resources/OPL3/Polanie/muzyka10.s3m",
 	"resources/OPL3/Polanie/muzyka15.s3m",
@@ -108,6 +109,7 @@ export const invalidSongs = [
 	"resources/OPL3/Witchaven/SONGS.54.HMP",
 	"resources/OPL3/Witchaven/SONGS.59.HMP",
 	"resources/OPL3/Witchaven/SONGS.60.HMP",
+	"resources/OPL3/Z/C_INIT.XMI",
 ];
 
 const issues = [
@@ -190,6 +192,12 @@ const issues = [
 			"VGMPF/PC/Theme Park/INTRO3.HMP",
 			"VGMPF/PC/Theme Park/INTRO4.HMP",
 			"VGMPF/PC/Theme Park/INTRO5.HMP",
+		] },
+		{ name: "HMP song too long", songs: [
+			"resources/OPL3/Prisoner of Ice/002.hmp",
+			"resources/OPL3/Prisoner of Ice/005.hmp",
+			"resources/OPL3/Prisoner of Ice/016.hmp",
+			"resources/OPL3/Prisoner of Ice/028.hmp",
 		] },
 		{ name: "HMI excessive instruments", songs: [
 			"resources/OPL3/Battle Arena Toshinden/EIJI-AMIDI.HMI",
